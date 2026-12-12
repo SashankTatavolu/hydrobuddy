@@ -1,7 +1,8 @@
+
 {
   "name": "hydrobuddy",
   "version": "0.1.0",
-  "description": "An animated hydration companion for JavaScript applications",
+  "description": "An animated hydration companion for websites, built with Web Components.",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
@@ -19,6 +20,25 @@
   "engines": {
     "node": ">=20"
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SashankTatavolu/hydrobuddy.git"
+  },
+  "homepage": "https://github.com/SashankTatavolu/hydrobuddy#readme",
+  "bugs": {
+    "url": "https://github.com/SashankTatavolu/hydrobuddy/issues"
+  },
+  "keywords": [
+    "hydration",
+    "water-reminder",
+    "water-tracker",
+    "hydration-tracker",
+    "mascot",
+    "web-component",
+    "typescript",
+    "hydration-widget",
+    "drink-water"
+  ],
   "scripts": {
     "dev": "vite",
     "clean": "rm -rf dist",
@@ -26,15 +46,6 @@
     "test": "vitest run",
     "prepublishOnly": "npm run clean && npm run build"
   },
-  "keywords": [
-    "hydration",
-    "water-reminder",
-    "water-tracker",
-    "mascot",
-    "web-component",
-    "typescript",
-    "hydration-widget"
-  ],
   "devDependencies": {
     "@types/node": "^22.0.0",
     "jsdom": "^29.1.1",
