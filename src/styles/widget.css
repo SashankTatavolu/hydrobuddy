@@ -1,0 +1,125 @@
+
+.hb-container {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 999999;
+  font-family: Inter, system-ui, sans-serif;
+  color: #172b3a;
+}
+
+.hb-mascot {
+  width: 88px;
+  cursor: pointer;
+  animation: hb-float 3s ease-in-out infinite;
+  transition: transform 200ms ease;
+}
+
+.hb-mascot:hover {
+  transform: scale(1.08);
+}
+
+.hb-mascot svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+
+@keyframes hb-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.hb-panel {
+  width: 300px;
+  margin-bottom: 14px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e5edf2;
+  border-radius: 22px;
+  box-shadow: 0 12px 45px rgba(20, 70, 100, .15);
+}
+
+.hb-panel[hidden] {
+  display: none;
+}
+
+.hb-title {
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.hb-subtitle {
+  margin-top: 5px;
+  color: #718096;
+  font-size: 13px;
+}
+
+.hb-progress {
+  height: 10px;
+  margin: 18px 0;
+  overflow: hidden;
+  background: #e5f5fc;
+  border-radius: 20px;
+}
+
+.hb-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #59c9ed, #168cbd);
+  border-radius: inherit;
+  transition: width 300ms ease;
+}
+
+.hb-drink-button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: #299dcc;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hb-drink-button:hover {
+  background: #1679a6;
+}
+
+@media (max-width: 480px) {
+  .hb-container {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .hb-panel {
+    width: min(300px, calc(100vw - 32px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hb-mascot {
+    animation: none;
+    transition: none;
+  }
+
+  .hb-progress-fill {
+    transition: none;
+  }
+}
+
+
+.hb-goal-reached {
+  animation: hb-celebrate 0.5s ease-in-out 3;
+}
+
+@keyframes hb-celebrate {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  25% { transform: translateY(-12px) rotate(-8deg); }
+  75% { transform: translateY(-12px) rotate(8deg); }
+}
