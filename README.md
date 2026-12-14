@@ -1,12 +1,14 @@
 # HydroBuddy 💧
 
-An animated hydration companion for websites, built with lightweight, framework-independent Web Components.
+**An animated hydration companion for websites, built with lightweight, framework-independent Web Components.**
 
-HydroBuddy adds a friendly water-droplet mascot to your website. Visitors can track their daily water intake, set hydration goals, and receive gentle reminders to stay hydrated.
+HydroBuddy brings a friendly animated water-droplet mascot to your website. It helps visitors track their daily water intake, set hydration goals, and receive gentle reminders to stay hydrated.
 
-**GitHub:** https://github.com/SashankTatavolu/hydrobuddy
+**[🌐 Live Playground](https://hydrobuddy-ten.vercel.app/)** · **[📦 npm Package](https://www.npmjs.com/package/hydrobuddy)** · **[💻 GitHub Repository](https://github.com/SashankTatavolu/hydrobuddy)**
 
-## Features
+---
+
+## ✨ Features
 
 - 💧 Animated floating water-droplet mascot
 - 📊 Daily hydration tracking and progress
@@ -24,7 +26,15 @@ HydroBuddy adds a friendly water-droplet mascot to your website. Visitors can tr
 - 📱 Responsive design
 - ⚡ Framework-independent Web Component
 
-## Installation
+## 🚀 Live Demo
+
+Try HydroBuddy in the interactive playground:
+
+**[https://hydrobuddy-ten.vercel.app/](https://hydrobuddy-ten.vercel.app/)**
+
+Customize the widget, experiment with its appearance and reminder settings, and generate configuration code for your website.
+
+## 📦 Installation
 
 Install HydroBuddy using npm:
 
@@ -32,9 +42,9 @@ Install HydroBuddy using npm:
 npm install hydrobuddy
 ```
 
-## Quick Start
+## ⚡ Quick Start
 
-Add the following to your JavaScript application:
+Import HydroBuddy into your JavaScript application:
 
 ```javascript
 import "hydrobuddy";
@@ -46,9 +56,9 @@ Then add the custom element to your HTML:
 <hydro-buddy></hydro-buddy>
 ```
 
-That's it! HydroBuddy will appear as a floating hydration companion.
+That's it! HydroBuddy will appear as a floating hydration companion on your website.
 
-## Configuration
+## ⚙️ Configuration
 
 Customize HydroBuddy using HTML attributes:
 
@@ -70,27 +80,27 @@ Customize HydroBuddy using HTML attributes:
 ></hydro-buddy>
 ```
 
-## Configuration Attributes
+### Configuration Attributes
 
-| Attribute | Default | Description |
-|---|---|---|
-| `daily-goal` | `2000` | Daily hydration goal in millilitres |
-| `position` | `bottom-right` | Widget position: `bottom-left` or `bottom-right` |
-| `theme` | Automatic styling | `light`, `dark`, or `auto` |
-| `accent-color` | `#299dcc` | Custom accent color |
-| `reminders` | `true` | Enable or disable reminders |
-| `reminder-interval` | `60` | Reminder interval in minutes |
-| `start-time` | `09:00` | Start of active reminder hours |
-| `end-time` | `21:00` | End of active reminder hours |
-| `reminder-message` | Default message | Custom reminder message |
-| `amounts` | `150,250,500` | Comma-separated quick-add amounts |
-| `mascot-size` | `medium` | Mascot size: `small`, `medium`, or `large` |
-| `title` | `Hey, hydrate! 💧` | Widget heading |
-| `subtitle` | Default subtitle | Widget description |
+| Attribute             | Default              | Description                                          |
+| --------------------- | -------------------- | ---------------------------------------------------- |
+| `daily-goal`        | `2000`             | Daily hydration goal in millilitres                  |
+| `position`          | `bottom-right`     | Widget position: `bottom-left` or `bottom-right` |
+| `theme`             | `auto`             | Appearance: `light`, `dark`, or `auto`         |
+| `accent-color`      | `#299dcc`          | Custom accent color                                  |
+| `reminders`         | `true`             | Enable or disable reminders                          |
+| `reminder-interval` | `60`               | Reminder interval in minutes                         |
+| `start-time`        | `09:00`            | Start of active reminder hours                       |
+| `end-time`          | `21:00`            | End of active reminder hours                         |
+| `reminder-message`  | Default message      | Custom reminder message                              |
+| `amounts`           | `150,250,500`      | Comma-separated quick-add amounts                    |
+| `mascot-size`       | `medium`           | Mascot size: `small`, `medium`, or `large`     |
+| `title`             | `Hey, hydrate! 💧` | Widget heading                                       |
+| `subtitle`          | Default subtitle     | Widget description                                   |
 
-## Customization Examples
+## 🎨 Customization Examples
 
-### Set a daily goal
+### Set a daily hydration goal
 
 ```html
 <hydro-buddy daily-goal="3000"></hydro-buddy>
@@ -126,7 +136,7 @@ Available themes:
 <hydro-buddy reminders="false"></hydro-buddy>
 ```
 
-## Events
+## 📡 Events
 
 HydroBuddy dispatches custom DOM events that your application can listen to.
 
@@ -171,21 +181,19 @@ document.addEventListener("hydro:reminder", (event) => {
 });
 ```
 
-### `hydro:undo`
+### Other Events
 
-Fires when the visitor removes their last water entry.
+| Event                   | Description                                           |
+| ----------------------- | ----------------------------------------------------- |
+| `hydro:undo`          | Fires when the visitor removes their last water entry |
+| `hydro:widget-toggle` | Fires when the widget opens or closes                 |
+| `hydro:storage-error` | Fires when browser storage cannot save hydration data |
 
-### `hydro:widget-toggle`
+All custom events bubble and are composed, allowing applications to listen for them outside the component's Shadow DOM.
 
-Fires when the widget opens or closes.
+## 🔒 Data Storage and Privacy
 
-### `hydro:storage-error`
-
-Fires when browser storage cannot save hydration data.
-
-## Data Storage and Privacy
-
-HydroBuddy stores daily hydration entries in the visitor's browser using localStorage.
+HydroBuddy stores daily hydration entries in the visitor's browser using `localStorage`.
 
 - No account registration required.
 - No backend server required.
@@ -195,9 +203,9 @@ HydroBuddy stores daily hydration entries in the visitor's browser using localSt
 
 HydroBuddy does not currently synchronize data across devices.
 
-## Reminder Behaviour
+## ⏰ Reminder Behaviour
 
-Hydration reminders use the browser's JavaScript timers.
+Hydration reminders use browser JavaScript timers.
 
 - Reminders respect configured active hours.
 - Visitors can pause and resume reminders.
@@ -207,7 +215,7 @@ Hydration reminders use the browser's JavaScript timers.
 
 **Note:** Background notifications are not currently supported. Reminders may be delayed while the browser tab is hidden or the page is closed.
 
-## Accessibility
+## ♿ Accessibility
 
 HydroBuddy includes:
 
@@ -218,17 +226,17 @@ HydroBuddy includes:
 - Reduced-motion preferences
 - Responsive layout
 
-## Browser Compatibility
+## 🌐 Browser Compatibility
 
 HydroBuddy requires a modern browser with support for:
 
 - Custom Elements
 - Shadow DOM
 - ES Modules
-- localStorage
+- `localStorage`
 - CSS animations
 
-## Development
+## 🛠️ Development
 
 Clone the repository:
 
@@ -261,19 +269,25 @@ Run tests:
 npm test
 ```
 
-## License
+## 🤝 Contributing
+
+Contributions, suggestions, and bug reports are welcome!
+
+If you find a bug or have an idea for improvement:
+
+1. Open an issue describing the problem or suggestion.
+2. Fork the repository.
+3. Create a feature branch.
+4. Submit a pull request.
+
+Please include relevant details and testing information with your contribution.
+
+## 📄 License
 
 HydroBuddy is released under the MIT License.
 
 See [LICENSE](LICENSE) for details.
 
-## Contributing
-
-Contributions, suggestions, and bug reports are welcome!
-
-Please open an issue or submit a pull request on GitHub.
-
 ---
 
-Built with 💧 for a more hydrated web.
-
+**Built with 💧 for a more hydrated web.**
